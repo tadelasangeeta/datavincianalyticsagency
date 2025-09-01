@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, Sans-serif;
+  background: #f4f6f8;
+}
+.app{
+  text-align: center;
+  padding: 20px;
+}
+.header{
+  background: #4a90e2;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+.content{
+  margin-top: 20px;
+  display: grid;
+  gap:40px;
+}
+/* ===== Task 1: Card Layout ===== */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+}
+.card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+.card:hover{
+  transform: translateY(-5px);
+}
+.card h3{
+  margin:0 0 10px;
+}
+.btn{
+  background: #4a90e2;
+  border:none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn:hover{
+  background:#357adb;
+}
+
+/* ===== Task 2: Checkbox Tree ===== */
+.check-container{
+  text-align: left;
+  background:#fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow:0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.nested{
+  margin-left:20px;
+  margin-top:5px;
+}
+/* ===== Responsive ===== */
+@media (max-width: 768px){
+  .header{
+    font-size: 16px;
+    padding: 10px;
+  }
+  .btn{
+    width:100%;
+  }
+}
